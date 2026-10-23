@@ -1,0 +1,113 @@
+{
+  "source_base_commit": "8e5c935d25d84084ec774b9fc72ce14a86c38714",
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8"
+  },
+  "data_sha256": "2f35098f91680ee8608cf0b157f0d888b55a8a512bd9b2367d4adbcb19791bd7",
+  "features": [
+    "密度",
+    "含糖率"
+  ],
+  "scaling": "none",
+  "seed": 42,
+  "train_ids": [
+    16,
+    1,
+    5,
+    4,
+    9,
+    10,
+    17,
+    11,
+    14,
+    6,
+    2
+  ],
+  "test_ids": [
+    3,
+    15,
+    12,
+    13,
+    7,
+    8
+  ],
+  "y_true": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    1
+  ],
+  "parameters": {
+    "logistic_gradDesc": {
+      "learning_rate": 0.3,
+      "num_iterations": 1000,
+      "threshold": 0.5
+    },
+    "knn_k3": {
+      "k": 3,
+      "distance": "euclidean"
+    }
+  },
+  "logistic_beta": [
+    3.705545429323585,
+    23.966914088210462,
+    -7.313710262375329
+  ],
+  "logistic_train_nll_sum": 3.1086796896621505,
+  "metrics": {
+    "logistic_gradDesc": {
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 0.3333333333333333,
+      "f1": 0.4,
+      "confusion_matrix_labels_0_1": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "y_pred": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "knn_k3": {
+      "accuracy": 0.8333333333333334,
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1": 0.8571428571428571,
+      "confusion_matrix_labels_0_1": [
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "y_pred": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    }
+  }
+}
